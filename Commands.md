@@ -10,3 +10,4 @@ Enable Windows 11 transparency mode
 Disable Windows 11 transparency mode
 ## screenshot
 Take a screenshot in five seconds
+# Apps
