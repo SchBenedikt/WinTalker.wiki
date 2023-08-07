@@ -10,4 +10,22 @@ Enable Windows 11 transparency mode
 Disable Windows 11 transparency mode
 ## screenshot
 Take a screenshot in five seconds
+## shutdown
+Shutdown the device
+## restart
+Restart the device
+## system info
+Shows system infos
 # Apps
+Open Apps
+## open explorer
+Opens Microsoft Windows Explorer
+## open taskmanager
+Opens Microsoft Windows Taskmanager
+## Microsoft Office
+### open excel
+Opens Microsoft Office Excel
+### open word
+Opens Microsoft Office Word
+### open powerpoint
+Opens Microsoft Office Powerpoint
